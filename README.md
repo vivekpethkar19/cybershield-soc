@@ -1,6 +1,6 @@
-# ??? CyberShield SOC
+# 🛡️ CyberShield SOC
 
-### Intelligent Security Operations � AI-Powered Threat Detection � Incident Response
+### Intelligent Security Operations • AI-Powered Threat Detection • Incident Response
 
 <p align="center">
   <strong>An AI-assisted cybersecurity platform for security monitoring, threat investigation, risk assessment, and incident response.</strong>
@@ -17,7 +17,7 @@
 
 ---
 
-## ?? Overview
+## 📌 Overview
 
 **CyberShield SOC** is an intelligent Security Operations Center (SOC) platform developed to support defensive cybersecurity operations through centralized security monitoring, threat detection, incident management, analytics, and AI-assisted investigation.
 
@@ -27,13 +27,13 @@ Rather than treating alerts as isolated events, CyberShield SOC aims to connect 
 
 > **Our mission:** Make security monitoring and incident investigation more accessible, understandable, and actionable through intelligent automation and AI assistance.
 
-## ?? Vision
+## 🎯 Vision
 
 Build a modular cybersecurity platform that combines traditional security detection with AI-assisted analysis, evidence-based recommendations, and structured incident response.
 
-## ? Core Capabilities
+## ✨ Core Capabilities
 
-### ?? 01. Security Operations Dashboard
+### 📊 01. Security Operations Dashboard
 
 A centralized view of security operations.
 
@@ -42,7 +42,7 @@ A centralized view of security operations.
 - Analyze security activity through analytics.
 - Support faster identification of events requiring investigation.
 
-### ?? 02. Intelligent Threat Detection
+### 🔍 02. Intelligent Threat Detection
 
 Analyze security events to identify potentially suspicious behavior.
 
@@ -51,7 +51,7 @@ Analyze security events to identify potentially suspicious behavior.
 - Detection of suspicious authentication activity.
 - Investigation support through event details and findings.
 
-### ?? 03. Phishing Detection & Analysis
+### 🎣 03. Phishing Detection & Analysis
 
 Help identify potentially malicious URLs and email content.
 
@@ -60,7 +60,7 @@ Help identify potentially malicious URLs and email content.
 - Findings to support phishing investigations.
 - Defensive recommendations for suspicious content.
 
-### ?? 04. Vulnerability Assessment
+### 🛡️ 04. Vulnerability Assessment
 
 Support authorized security assessment and remediation workflows.
 
@@ -69,7 +69,7 @@ Support authorized security assessment and remediation workflows.
 - Risk-oriented findings.
 - Recommendations to help prioritize remediation.
 
-### ?? 05. AI Security Copilot
+### 🤖 05. AI Security Copilot
 
 An AI-assisted security analyst powered by the Google Gemini API, with rule-based fallbacks when AI responses are unavailable.
 
@@ -80,7 +80,7 @@ An AI-assisted security analyst powered by the Google Gemini API, with rule-base
 - Highlight missing evidence and uncertainty.
 - Support analysts without claiming that suggested actions have already been executed.
 
-### ?? 06. Incident Management
+### 🚨 06. Incident Management
 
 Organize the response process from detection to resolution.
 
@@ -90,7 +90,7 @@ Organize the response process from detection to resolution.
 - Support mitigation and resolution workflows.
 - Maintain a structured view of incident progress.
 
-### ?? 07. MITRE ATT&CK Integration
+### 🗺️ 07. MITRE ATT&CK Integration
 
 Use the MITRE ATT&CK knowledge base to add context to security investigations.
 
@@ -99,7 +99,7 @@ Use the MITRE ATT&CK knowledge base to add context to security investigations.
 - Improve the context available to security analysts.
 - Assist with structured defensive investigations.
 
-### ?? 08. Security Analytics & Reporting
+### 📈 08. Security Analytics & Reporting
 
 Turn security records into useful operational insights.
 
@@ -110,7 +110,7 @@ Turn security records into useful operational insights.
 
 ---
 
-## ??? System Architecture
+## 🏗️ System Architecture
 
 ```text
                      SECURITY ANALYST
@@ -121,7 +121,7 @@ Turn security records into useful operational insights.
                 | Dashboard & Workflows  |
                 +-----------+------------+
                             |
-                       REST API
+                         REST API
                             |
                             v
                 +------------------------+
@@ -133,8 +133,8 @@ Turn security records into useful operational insights.
           |                 |                 |
           v                 v                 v
   +---------------+ +---------------+ +---------------+
-  | Threat        | | Alerts &       | | Analytics &   |
-  | Detection     | | Incidents      | | Reporting     |
+  | Threat        | | Alerts &      | | Analytics &   |
+  | Detection     | | Incidents     | | Reporting     |
   +---------------+ +---------------+ +---------------+
           |                 |                 |
           +-----------------+-----------------+
@@ -149,7 +149,7 @@ Turn security records into useful operational insights.
                                           |
                                           v
                                  +------------------+
-                                 | Google Gemini   |
+                                 | Google Gemini    |
                                  | API              |
                                  +------------------+
 
@@ -157,11 +157,12 @@ Turn security records into useful operational insights.
                               |
                               v
                     Investigation Context
+
 ```
 
 *This diagram represents the intended logical architecture. Actual integrations depend on the implementation and configuration of each module.*
 
-## ?? Incident Response Workflow
+## 🔄 Incident Response Workflow
 
 ```text
 Security Event
@@ -183,16 +184,17 @@ Mitigation & Remediation
       |
       v
 Resolution & Reporting
+
 ```
 
 The AI Security Copilot assists with explanations and recommendations throughout the workflow. Analysts remain responsible for validating findings and approving response actions.
 
 ---
 
-## ?? Technology Stack
+## 💻 Technology Stack
 
 | Layer | Technology | Purpose |
-|---|---|---|
+| --- | --- | --- |
 | Frontend | Next.js | Web application and dashboard |
 | UI Framework | React | Reusable interface components |
 | Programming Language | TypeScript | Frontend development |
@@ -205,55 +207,56 @@ The AI Security Copilot assists with explanations and recommendations throughout
 | API Documentation | Swagger UI | API exploration and testing |
 | Version Control | Git and GitHub | Source control and collaboration |
 
-## ?? Project Structure
+## 📁 Project Structure
 
 ```text
 cybershield-soc/
-�
-+-- backend/
-�   +-- app/
-�   �   +-- alerts/
-�   �   +-- analytics/
-�   �   +-- copilot/
-�   �   +-- detection/
-�   �   +-- incidents/
-�   �   +-- main.py
-�   �
-�   +-- scripts/
-�   +-- requirements.txt
-�
-+-- frontend/
-�   +-- src/
-�
-+-- docs/
-+-- mitre/
-+-- ml/
-+-- scripts/
-+-- tests/
-�
-+-- AI_RULES.md
-+-- PROJECT_CONTEXT.md
-+-- SECURITY.md
-+-- README.md
+│
+├── backend/
+│   ├── app/
+│   │   ├── alerts/
+│   │   ├── analytics/
+│   │   ├── copilot/
+│   │   ├── detection/
+│   │   ├── incidents/
+│   │   └── main.py
+│   │
+│   ├── scripts/
+│   └── requirements.txt
+│
+├── frontend/
+│   └── src/
+│
+├── docs/
+├── mitre/
+├── ml/
+├── scripts/
+├── tests/
+│
+├── AI_RULES.md
+├── PROJECT_CONTEXT.md
+├── SECURITY.md
+└── README.md
+
 ```
 
 *The directory tree is representative; update it if your local project structure changes.*
 
 ---
 
-## ?? Getting Started
+## 🚀 Getting Started
 
 Follow these instructions to run the project locally on Windows.
 
-### ?? Prerequisites
+### ⚙️ Prerequisites
 
 Install the following:
 
-- Python compatible with the project's dependencies.
-- Node.js and npm.
-- Git.
-- A Supabase project.
-- A Google Gemini API key for AI Copilot functionality.
+* Python compatible with the project's dependencies.
+* Node.js and npm.
+* Git.
+* A Supabase project.
+* A Google Gemini API key for AI Copilot functionality.
 
 ### 1. Clone the Repository
 
@@ -262,6 +265,7 @@ After publishing your repository to GitHub, run:
 ```bash
 git clone <YOUR_GITHUB_REPOSITORY_URL>
 cd cybershield-soc
+
 ```
 
 Replace the placeholder with your actual repository URL.
@@ -275,6 +279,7 @@ cd backend
 python -m venv venv
 .\venv\Scripts\Activate.ps1
 pip install -r requirements.txt
+
 ```
 
 ### 3. Configure Environment Variables
@@ -287,15 +292,16 @@ SUPABASE_ANON_KEY=your_supabase_anon_key
 SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key
 GEMINI_API_KEY=your_gemini_api_key
 GEMINI_MODEL=gemini-3.5-flash-lite
+
 ```
 
 **Security requirements:**
 
-- Replace all example values with your own credentials.
-- Never commit `.env` files to GitHub.
-- Never expose the Supabase service-role key in frontend code.
-- Store privileged credentials only in the backend environment.
-- Do not share API keys in screenshots, logs, or public repositories.
+* Replace all example values with your own credentials.
+* Never commit `.env` files to GitHub.
+* Never expose the Supabase service-role key in frontend code.
+* Store privileged credentials only in the backend environment.
+* Do not share API keys in screenshots, logs, or public repositories.
 
 ### 4. Run the Backend
 
@@ -303,6 +309,7 @@ From the `backend` directory, activate the virtual environment if necessary and 
 
 ```powershell
 uvicorn app.main:app --reload
+
 ```
 
 Backend:
@@ -321,6 +328,7 @@ Open a second terminal at the project root:
 cd frontend
 npm install
 npm run dev
+
 ```
 
 Open the application:
@@ -331,55 +339,55 @@ Configure any required frontend environment variables using the names expected b
 
 ---
 
-## ?? Testing & Verification
+## ✅ Testing & Verification
 
 Before considering a feature ready, verify:
 
-- [ ] Backend starts successfully.
-- [ ] API documentation loads.
-- [ ] Authentication and authorization behave correctly.
-- [ ] Database access policies restrict unauthorized access.
-- [ ] Threat detection produces expected results for test events.
-- [ ] Alert and incident workflows operate correctly.
-- [ ] Gemini-powered endpoints work when configured.
-- [ ] Rule-based fallbacks work when Gemini is unavailable.
-- [ ] Frontend pages communicate correctly with the backend.
-- [ ] Errors are handled without exposing credentials or sensitive data.
+* [ ] Backend starts successfully.
+* [ ] API documentation loads.
+* [ ] Authentication and authorization behave correctly.
+* [ ] Database access policies restrict unauthorized access.
+* [ ] Threat detection produces expected results for test events.
+* [ ] Alert and incident workflows operate correctly.
+* [ ] Gemini-powered endpoints work when configured.
+* [ ] Rule-based fallbacks work when Gemini is unavailable.
+* [ ] Frontend pages communicate correctly with the backend.
+* [ ] Errors are handled without exposing credentials or sensitive data.
 
 Use test accounts and non-sensitive sample data during development.
 
-## ?? Security & Responsible Use
+## 🔒 Security & Responsible Use
 
 CyberShield SOC is designed for educational and defensive cybersecurity use.
 
-- Assess only systems you own or have explicit permission to test.
-- Protect API keys, authentication tokens, and database credentials.
-- Apply least-privilege access controls.
-- Validate untrusted input.
-- Avoid recording sensitive information in application logs.
-- Review AI-generated findings before taking action.
-- Keep dependencies updated and conduct security testing before deployment.
+* Assess only systems you own or have explicit permission to test.
+* Protect API keys, authentication tokens, and database credentials.
+* Apply least-privilege access controls.
+* Validate untrusted input.
+* Avoid recording sensitive information in application logs.
+* Review AI-generated findings before taking action.
+* Keep dependencies updated and conduct security testing before deployment.
 
 AI output may be inaccurate or incomplete. All security findings and remediation recommendations should be validated by an authorized analyst.
 
 **This project is not represented as a production-ready SOC without additional testing, security hardening, monitoring, and operational validation.**
 
-## ??? Development Roadmap
+## 🗺️ Development Roadmap
 
 The roadmap should reflect verified project progress.
 
-- [x] Core backend API structure
-- [x] Security alert and incident workflows
-- [x] MITRE ATT&CK technique import
-- [x] Gemini Copilot integration with fallback logic
-- [ ] Complete end-to-end integration testing
-- [ ] Expand automated test coverage
-- [ ] Complete frontend and backend integration validation
-- [ ] Configure and verify deployment
-- [ ] Perform a production security review
-- [ ] Improve operational monitoring and documentation
+* [x] Core backend API structure
+* [x] Security alert and incident workflows
+* [x] MITRE ATT&CK technique import
+* [x] Gemini Copilot integration with fallback logic
+* [ ] Complete end-to-end integration testing
+* [ ] Expand automated test coverage
+* [ ] Complete frontend and backend integration validation
+* [ ] Configure and verify deployment
+* [ ] Perform a production security review
+* [ ] Improve operational monitoring and documentation
 
-## ?? Project Objectives
+## 🎯 Project Objectives
 
 CyberShield SOC demonstrates how modern web technologies and AI can support defensive security operations.
 
@@ -390,7 +398,7 @@ CyberShield SOC demonstrates how modern web technologies and AI can support defe
 5. Support evidence-based defensive recommendations.
 6. Demonstrate practical skills in software development, APIs, databases, and cybersecurity.
 
-## ?? Contributing
+## 🤝 Contributing
 
 Suggestions, bug reports, and improvements are welcome.
 
@@ -401,13 +409,8 @@ When reporting a problem:
 3. Remove credentials and sensitive data from logs.
 4. Never publish confidential security information.
 
-## ?? License
+## 📜 License
 
 A license has not yet been specified. Add a `LICENSE` file before distributing this project under an open-source license.
 
 ---
-
-<p align="center">
-  <strong>CyberShield SOC</strong><br/>
-  Intelligent Monitoring. Informed Investigation. Defensive Security.
-</p>
